@@ -1,0 +1,2 @@
+Welcome to the **M-Salim-Bupati-Rembang** wiki!
+Sebuah CMS Pemkab Rembang yang memudahkan kita dalam membuat website html dengan mode CMS, Sangat ringan dan mudah diakses dimobile atauun dekstop juga sangat mudah dalam penginstalan di server karena hanya sebuat HTML
